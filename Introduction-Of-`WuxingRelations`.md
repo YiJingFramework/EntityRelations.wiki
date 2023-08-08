@@ -1,4 +1,4 @@
-# GuaDerivations 简介
+# `WuxingRelations` 简介
 
 `YiJingFramework.EntityRelations.WuxingRelations` 命名空间主要五行生克关系，举例而言：
 

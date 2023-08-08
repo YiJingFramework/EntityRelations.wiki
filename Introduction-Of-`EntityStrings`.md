@@ -1,4 +1,4 @@
-# EntityStrings 简介
+# `EntityStrings` 简介
 
 `YiJingFramework.EntityRelations.EntityStrings` 命名空间主要提供易学实体到字符串的转换，举例而言：
 

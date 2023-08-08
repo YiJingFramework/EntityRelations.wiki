@@ -1,4 +1,4 @@
-# EntityCharacteristics 简介
+# `EntityCharacteristics` 简介
 
 `YiJingFramework.EntityRelations.EntityCharacteristics` 命名空间主要提供易学实体的阴阳五行属性。目前包括八卦和干支的五行，举例而言：
 

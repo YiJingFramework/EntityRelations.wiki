@@ -1,4 +1,4 @@
-# GuaDerivations 简介
+# `GuaDerivations` 简介
 
 `YiJingFramework.EntityRelations.GuaDerivations` 命名空间主要提供卦的变换，举例而言：
 

@@ -1,4 +1,4 @@
-# GuaCharacters 简介
+# `GuaCharacters` 简介
 
 `YiJingFramework.EntityRelations.GuaCharacters` 命名空间主要提供卦到 unicode 字符的转换，举例而言（如果看不见注释中的字符，可能是编码或者字体的问题）：
 
