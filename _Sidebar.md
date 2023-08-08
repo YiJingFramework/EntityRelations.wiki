@@ -4,7 +4,11 @@
 
 ## Main Pages
 
-- [Introduction](./Introduction)
+- [Introduction Of EntityCharacteristics](./Introduction-Of-EntityCharacteristics)
+- [Introduction Of EntityStrings](./Introduction-Of-EntityStrings)
+- [Introduction Of GuaCharacters](./Introduction-Of-GuaCharacters)
+- [Introduction Of GuaDerivations](./Introduction-Of-GuaDerivations)
+- [Introduction Of WuxingRelations](./Introduction-Of-WuxingRelations)
 
 ## Additional Pages
 
