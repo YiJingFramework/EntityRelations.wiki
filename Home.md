@@ -2,16 +2,14 @@ Welcome to the `YiJingFramework.EntityRelations` wiki!
 
 ---
 
-`YiJingFramework.EntityRelations` 是 [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki) 中的一个包。
+`YiJingFramework.EntityRelations` 是 [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki) 中的一个包。此包提供了一些关于易学实体之间的关系。
 
-此包提供了一些关于易学类型之间关系的扩展。
-
-[这里](./Use-Cases)提供了此包的一些用例。
+此 Wiki 的目录可以在侧边栏找到。
 
 ---
 
-`YiJingFramework.EntityRelations` is one of the packages of [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki).
+`YiJingFramework.EntityRelations` is one of the packages of [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki). This package provides some relationships between the Yi entities.
 
-This package provides some extensions of the most accepted relationships between the primitive types.
+Contents of the Wiki are listed in the sidebar.
 
-[Here](./Use-Cases) are some use cases of this package.
+> The English document is still being maintained. The [Legacy Use Cases](./Legacy-Use-Cases) might help.
