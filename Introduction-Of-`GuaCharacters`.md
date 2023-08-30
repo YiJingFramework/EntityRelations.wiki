@@ -10,8 +10,8 @@ using YiJingFramework.PrimitiveTypes.GuaWithFixedCount;
 
 Console.OutputEncoding = System.Text.Encoding.Unicode;
 
-Console.WriteLine(GuaWith1Line.Parse("1").ToUnicodeChar()); // ⚊
-Console.WriteLine(GuaWith2Lines.Parse("11").ToUnicodeChar()); // ⚌
+Console.WriteLine(GuaWith1Yao.Parse("1").ToUnicodeChar()); // ⚊
+Console.WriteLine(GuaWith2Yaos.Parse("11").ToUnicodeChar()); // ⚌
 Console.WriteLine(GuaTrigram.Parse("111").ToUnicodeChar()); // ☰
 
 var c = GuaHexagram.Parse("111111").ToUnicodeChar();

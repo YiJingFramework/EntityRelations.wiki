@@ -9,15 +9,15 @@ using YiJingFramework.PrimitiveTypes.GuaWithFixedCount;
 
 var qian = GuaTrigram.Parse("111");
 Console.WriteLine(qian.Yinyang()); // Yang
-Console.WriteLine(qian.Wuxing()); // Metal
+Console.WriteLine(qian.Wuxing()); // Jin
 
 var zi = Dizhi.Zi;
 Console.WriteLine(zi.Yinyang()); // Yang
-Console.WriteLine(zi.Wuxing()); // Water
+Console.WriteLine(zi.Wuxing()); // Shui
 
 var jia = Tiangan.Yi;
 Console.WriteLine(jia.Yinyang()); // Yin
-Console.WriteLine(jia.Wuxing()); // Wood
+Console.WriteLine(jia.Wuxing()); // Mu
 ```
 
 其中，关于八卦会返回如下结果：
